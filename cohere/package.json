@@ -1,0 +1,19 @@
+{
+  "name": "dialoguedb-cohere-example",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "hello-world": "npx tsx src/hello-world.ts",
+    "streaming": "npx tsx src/streaming.ts"
+  },
+  "dependencies": {
+    "cohere-ai": "^8.3.1",
+    "dialogue-db": "^2.0.2",
+    "dotenv": "^16.4.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  }
+}
